@@ -1,6 +1,6 @@
 {
- "checked": "28 Dec 2026, 10:37",
- "note": "Added guide links for Master at Arms, Infiltrator, Assassin, Invoker, Martial Artist, Oracle and Titan from search results; mobalytics.gg, mgn.gg and metabot.gg pages could not be opened, so items, uniques and shares were not updated.",
+ "checked": "28 Dec 2026, 17:49",
+ "note": "Updated shares for the 10 most played (metabot.gg, 27 Dec) and added items or uniques for Master at Arms, Knight, Titan and Assassin.",
  "builds": [
   {
    "cls": "monk",
@@ -16,7 +16,7 @@
    ],
    "items": [],
    "name": "Acolyte of Chayula",
-   "share": 14.13,
+   "share": 13.3,
    "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados",
    "uniques": [
     "Brutus' Lead Sprinkler"
@@ -75,13 +75,25 @@
     {
      "title": "Lolcohol Whirling Blades Assassin - Min-Maxed",
      "url": "https://mobalytics.gg/poe-2/builds/whirling-blades-assassin-endgame-build"
+    },
+    {
+     "title": "Shadow Assassin Daggers Leveling to Endgame",
+     "url": "https://mobalytics.gg/poe-2/profile/m1py/builds/shadow-leveling-build-1-0"
     }
    ],
-   "items": [],
+   "items": [
+    "Crescent Dagger",
+    "Daggerfoot Shoes",
+    "Sleek Jacket",
+    "Freebooter Cap",
+    "Gladiatorial Helm"
+   ],
    "name": "Assassin",
-   "share": 4.32,
+   "share": 4.6,
    "skills": "Blade of Night, Eclipse, Viper Strike, Shroud; also Whirling Blades",
-   "uniques": []
+   "uniques": [
+    "Mageblood"
+   ]
   },
   {
    "cls": "witch",
@@ -140,7 +152,7 @@
     "Warmonger Bow"
    ],
    "name": "Deadeye",
-   "share": 5.85,
+   "share": 5.1,
    "skills": "Ice Shot, Snipe",
    "uniques": [
     "Headhunter",
@@ -189,7 +201,7 @@
     "Ultimate Life Flask"
    ],
    "name": "Gemling Legionnaire",
-   "share": 5.77,
+   "share": 5.3,
    "skills": "Incendiary Shot, Oil Grenade",
    "uniques": [
     "Belly of the Beast",
@@ -208,7 +220,7 @@
    ],
    "items": [],
    "name": "Infernalist",
-   "share": 5.64,
+   "share": 5.6,
    "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb",
    "uniques": []
   },
@@ -230,7 +242,7 @@
    ],
    "items": [],
    "name": "Infiltrator",
-   "share": 8.92,
+   "share": 7.5,
    "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades",
    "uniques": [
     "Brutus' Lead Sprinkler"
@@ -273,16 +285,24 @@
     {
      "title": "Whirling Assault Squire",
      "url": "https://mobalytics.gg/poe-2/builds/ruetoo-whirling-assault-squire-knight"
+    },
+    {
+     "title": "Allie's Squire Aurabot Guide",
+     "url": "https://mobalytics.gg/poe-2/builds/allie-s-squire-aurabot-guide"
     }
    ],
    "items": [],
    "name": "Knight",
-   "share": 4.11,
+   "share": 7.9,
    "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
    "uniques": [
     "Brutus' Lead Sprinkler",
     "Pillar of the Caged God",
-    "Greentusk"
+    "Greentusk",
+    "Irongrasp",
+    "Crown of Eyes",
+    "The Hallowed Monarch",
+    "Svalinn"
    ]
   },
   {
@@ -349,17 +369,24 @@
     {
      "title": "[1.0] Cyclone / Charged Slash - Master At Arms Duelist Build - League Starter to Endgame",
      "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter"
+    },
+    {
+     "title": "Definitiv Guide to Eviscerate Master at Arms",
+     "url": "https://mobalytics.gg/poe-2/builds/definitiv-master-at-arms-eviscerate"
     }
    ],
    "items": [
-    "Holy Longsword"
+    "Holy Longsword",
+    "Greatsword"
    ],
    "name": "Master at Arms",
-   "share": 23.52,
+   "share": 22.7,
    "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone",
    "uniques": [
     "Greentusk",
-    "Amor Mandragora"
+    "Amor Mandragora",
+    "Blood Price",
+    "Arvil's Wheel"
    ]
   },
   {
@@ -415,7 +442,7 @@
    ],
    "items": [],
    "name": "Ritualist",
-   "share": 2.39,
+   "share": 4.7,
    "skills": "Queen's Procession, Shadow Illusion; also Radiance",
    "uniques": [
     "Gloomform",
@@ -549,17 +576,27 @@
     {
      "title": "[1.0] Stampede Titan + Boss Melter - Budget Friendly",
      "url": "https://mobalytics.gg/poe-2/builds/stampede-warrior-kingkongor"
+    },
+    {
+     "title": "Ulf's Titan Sunder Slammer",
+     "url": "https://mobalytics.gg/poe-2/builds/titan-sunder-slammer-ulfhednar"
     }
    ],
    "items": [],
    "name": "Titan",
-   "share": 4.55,
+   "share": 4.5,
    "skills": "Sunder, Earthshatter; also Stampede",
    "uniques": [
     "Blood Price",
     "Loreweave",
     "Xoph's Blood",
-    "Mageblood"
+    "Mageblood",
+    "Thrillsteel",
+    "Sadist's Mercy",
+    "Constricting Command",
+    "Ingenuity",
+    "Ryslatha's Coil",
+    "Heart of the Well"
    ]
   },
   {
