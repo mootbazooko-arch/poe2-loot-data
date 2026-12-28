@@ -1,6 +1,6 @@
 {
- "checked": "28 Dec 2026, 00:13",
- "note": "Added 26 builds; two guide pages failed to load.",
+ "checked": "28 Dec 2026, 00:29",
+ "note": "Added guide links for Master at Arms, Assassin and Lich; mobalytics.gg and mgn.gg pages could not be opened, so items and shares were not updated.",
  "builds": [
   {
    "cls": "monk",
@@ -63,6 +63,10 @@
     {
      "title": "Perma Eclipse Dagger Assassin Leveling & Endgame Guide",
      "url": "https://mobalytics.gg/poe-2/builds/scorpius-shadow-league-starter"
+    },
+    {
+     "title": "The Infinite Eclipse Reapers Touch Assassin (End Game Build Guide)",
+     "url": "https://mobalytics.gg/poe-2/builds/infinite-eclipse-reapers-touch-assassin-end-game-build-guide"
     }
    ],
    "items": [],
@@ -271,6 +275,10 @@
     {
      "title": "ED Contagion Lich League Starter",
      "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+    },
+    {
+     "title": "Plants Abyssal Lich League Starter (Level 1 to Endgame)",
+     "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t"
     }
    ],
    "items": [],
@@ -309,6 +317,10 @@
     {
      "title": "Definitiv Guide to Eviscerate Master at Arms",
      "url": "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/definitiv-guide-to-eviscerate-master-at-arms-1-0"
+    },
+    {
+     "title": "Stormlord Duelist - Early Endgame To Pinnacle",
+     "url": "https://mobalytics.gg/poe-2/builds/imortilize-storm-lord-duelist-endgame"
     }
    ],
    "items": [
