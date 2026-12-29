@@ -1,6 +1,6 @@
 {
- "checked": "28 Dec 2026, 17:54",
- "note": "Added new guides or gear for Master at Arms, Acolyte of Chayula, Knight, Infiltrator, Infernalist, Gemling Legionnaire and Assassin.",
+ "checked": "29 Dec 2026, 10:43",
+ "note": "Updated shares for the top 10 and added new gear or guides for Master at Arms, Knight, Infernalist, Ritualist, Assassin, Deadeye and Titan.",
  "builds": [
   {
    "cls": "monk",
@@ -20,7 +20,7 @@
    ],
    "items": [],
    "name": "Acolyte of Chayula",
-   "share": 13.3,
+   "share": 10.9,
    "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados; also Whirling Blades, Dreamer's Wrath",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -100,14 +100,18 @@
     "Gladiatorial Helm",
     "Plate Piercer",
     "Ornate Knife",
-    "Spectral Kris"
+    "Spectral Kris",
+    "Storm Dagger",
+    "Ritual Dagger"
    ],
    "name": "Assassin",
-   "share": 4.6,
+   "share": 5.4,
    "skills": "Blade of Night, Eclipse, Viper Strike, Shroud; also Whirling Blades",
    "uniques": [
     "Mageblood",
-    "Vestige of Darkness"
+    "Vestige of Darkness",
+    "Cospri's Will",
+    "Snakebite"
    ]
   },
   {
@@ -164,7 +168,8 @@
    ],
    "items": [
     "Obliterator Bow",
-    "Warmonger Bow"
+    "Warmonger Bow",
+    "Subterfuge Mask"
    ],
    "name": "Deadeye",
    "share": 5.1,
@@ -220,7 +225,7 @@
     "Ultimate Life Flask"
    ],
    "name": "Gemling Legionnaire",
-   "share": 5.3,
+   "share": 4.2,
    "skills": "Incendiary Shot, Oil Grenade; also Rage Stacking Fire Cyclone",
    "uniques": [
     "Belly of the Beast",
@@ -242,14 +247,20 @@
     {
      "title": "[1.0] Infernalist 0-Button Tornado Loop Build Guide",
      "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-infernalist-0-button-loop-build-guide"
+    },
+    {
+     "title": "Infernalist Arc Mage",
+     "url": "https://mobalytics.gg/poe-2/profile/onemanaleft/builds/infernalist-arc-mage"
     }
    ],
    "items": [
-    "Siphoning Wand"
+    "Siphoning Wand",
+    "Feathered Raiment",
+    "Dueling Wand"
    ],
    "name": "Infernalist",
-   "share": 5.6,
-   "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage",
+   "share": 6.2,
+   "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage, Arc and Comet",
    "uniques": [
     "Byrnabas",
     "Blueflame Bracers"
@@ -277,7 +288,7 @@
    ],
    "items": [],
    "name": "Infiltrator",
-   "share": 7.5,
+   "share": 6.8,
    "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -332,7 +343,7 @@
    ],
    "items": [],
    "name": "Knight",
-   "share": 7.9,
+   "share": 8.2,
    "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -341,7 +352,11 @@
     "Irongrasp",
     "Crown of Eyes",
     "The Hallowed Monarch",
-    "Svalinn"
+    "Svalinn",
+    "Trampletoe",
+    "The Master's Reach",
+    "Aegis Aurora",
+    "Geofri's Sanctuary"
    ]
   },
   {
@@ -415,6 +430,10 @@
     {
      "title": "[1.0] Master At Arms Maces",
      "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one"
+    },
+    {
+     "title": "Ulfhednar Duelist League Starter",
+     "url": "https://mobalytics.gg/poe-2/builds/ulfhednar-duelist-league-starter"
     }
    ],
    "items": [
@@ -423,13 +442,17 @@
     "Iron Ring"
    ],
    "name": "Master at Arms",
-   "share": 22.7,
+   "share": 22.8,
    "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter",
    "uniques": [
     "Greentusk",
     "Amor Mandragora",
     "Blood Price",
-    "Arvil's Wheel"
+    "Arvil's Wheel",
+    "Mageblood",
+    "Constricting Command",
+    "Pragmatism",
+    "Oro's Sacrifice"
    ]
   },
   {
@@ -481,11 +504,15 @@
     {
      "title": "Pohx's Radiant Grief Ritualist",
      "url": "https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist"
+    },
+    {
+     "title": "Radiant Grief Righteous Fire Ritualist",
+     "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
     }
    ],
    "items": [],
    "name": "Ritualist",
-   "share": 4.7,
+   "share": 5.8,
    "skills": "Queen's Procession, Shadow Illusion; also Radiance",
    "uniques": [
     "Gloomform",
@@ -500,7 +527,13 @@
     "Mageblood",
     "Pale Sovereign's Demand",
     "Radiant Grief",
-    "Fireflower"
+    "Fireflower",
+    "Blackflame",
+    "Cracklecreep",
+    "Solerai's Radiance",
+    "Svalinn",
+    "Runeseeker's Call",
+    "Guiding Palm of the Heart"
    ]
   },
   {
@@ -623,12 +656,18 @@
     {
      "title": "Ulf's Titan Sunder Slammer",
      "url": "https://mobalytics.gg/poe-2/builds/titan-sunder-slammer-ulfhednar"
+    },
+    {
+     "title": "[1.0] Ancestral Bear Titan",
+     "url": "https://mobalytics.gg/poe-2/builds/dreamcore-bear-slams-titan"
     }
    ],
-   "items": [],
+   "items": [
+    "Maji Talisman"
+   ],
    "name": "Titan",
-   "share": 4.5,
-   "skills": "Sunder, Earthshatter; also Stampede",
+   "share": 4,
+   "skills": "Sunder, Earthshatter; also Stampede, Furious Slam (bear)",
    "uniques": [
     "Blood Price",
     "Loreweave",
@@ -639,7 +678,9 @@
     "Constricting Command",
     "Ingenuity",
     "Ryslatha's Coil",
-    "Heart of the Well"
+    "Heart of the Well",
+    "Amor Mandragora",
+    "Bhatair's Vengeance"
    ]
   },
   {
