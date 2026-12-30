@@ -1,6 +1,6 @@
 {
- "checked": "29 Dec 2026, 10:43",
- "note": "Updated top 10 shares and added gear or guides for Master at Arms, Knight, Infernalist, Ritualist, Assassin, Deadeye and Titan; one Infiltrator guide could not be opened.",
+ "checked": "30 Dec 2026, 10:44",
+ "note": "Updated top 10 shares, added Knight gear and new guide links for Knight, Infiltrator and Titan; a few Mobalytics pages could not be opened.",
  "builds": [
   {
    "cls": "monk",
@@ -20,7 +20,7 @@
    ],
    "items": [],
    "name": "Acolyte of Chayula",
-   "share": 10.9,
+   "share": 10.7,
    "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados; also Whirling Blades, Dreamer's Wrath",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -105,7 +105,7 @@
     "Ritual Dagger"
    ],
    "name": "Assassin",
-   "share": 5.4,
+   "share": 5.3,
    "skills": "Blade of Night, Eclipse, Viper Strike, Shroud; also Whirling Blades",
    "uniques": [
     "Mageblood",
@@ -172,7 +172,7 @@
     "Subterfuge Mask"
    ],
    "name": "Deadeye",
-   "share": 5.1,
+   "share": 5,
    "skills": "Ice Shot, Snipe",
    "uniques": [
     "Headhunter",
@@ -225,7 +225,7 @@
     "Ultimate Life Flask"
    ],
    "name": "Gemling Legionnaire",
-   "share": 4.2,
+   "share": 4.1,
    "skills": "Incendiary Shot, Oil Grenade; also Rage Stacking Fire Cyclone",
    "uniques": [
     "Belly of the Beast",
@@ -259,7 +259,7 @@
     "Dueling Wand"
    ],
    "name": "Infernalist",
-   "share": 6.2,
+   "share": 6.3,
    "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage, Arc and Comet",
    "uniques": [
     "Byrnabas",
@@ -284,11 +284,19 @@
     {
      "title": "[1.0] Shadow League Starter (Peuget2)",
      "url": "https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter"
+    },
+    {
+     "title": "Poison Dagger Infiltrator",
+     "url": "https://mobalytics.gg/poe-2/builds/path-of-evening-poison-dagger-infiltrator"
+    },
+    {
+     "title": "[1.0] Waggle Whirling Blades Infiltrator",
+     "url": "https://mobalytics.gg/poe-2/profile/waggle/builds/1-0-impale-daggers-infiltrator?weaponSet=set1&ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2Cdefault-variant"
     }
    ],
    "items": [],
    "name": "Infiltrator",
-   "share": 6.8,
+   "share": 6.6,
    "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -339,11 +347,17 @@
     {
      "title": "1.5 Million DPS 236% MS Squire & Knight Level + Endgame Builds",
      "url": "https://mobalytics.gg/poe-2/profile/mattjestic-multigaming/builds/knight"
+    },
+    {
+     "title": "Duelist / Knight Bloody Charged Slash (End Game)",
+     "url": "https://mobalytics.gg/poe-2/profile/slaydra-155vo5/builds/duelist-knight-bloody-charged-slash-end-game-t15-delete-boss-ultra-tanky-non-budget"
     }
    ],
-   "items": [],
+   "items": [
+    "Revered Vestments"
+   ],
    "name": "Knight",
-   "share": 8.2,
+   "share": 8.7,
    "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
    "uniques": [
     "Brutus' Lead Sprinkler",
@@ -356,7 +370,11 @@
     "Trampletoe",
     "The Master's Reach",
     "Aegis Aurora",
-    "Geofri's Sanctuary"
+    "Geofri's Sanctuary",
+    "Abyssus",
+    "Bristleboar",
+    "Chernobog's Pillar",
+    "Blood Price"
    ]
   },
   {
@@ -442,7 +460,7 @@
     "Iron Ring"
    ],
    "name": "Master at Arms",
-   "share": 22.8,
+   "share": 22.9,
    "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter",
    "uniques": [
     "Greentusk",
@@ -512,7 +530,7 @@
    ],
    "items": [],
    "name": "Ritualist",
-   "share": 5.8,
+   "share": 6,
    "skills": "Queen's Procession, Shadow Illusion; also Radiance",
    "uniques": [
     "Gloomform",
@@ -660,6 +678,10 @@
     {
      "title": "[1.0] Ancestral Bear Titan",
      "url": "https://mobalytics.gg/poe-2/builds/dreamcore-bear-slams-titan"
+    },
+    {
+     "title": "[1.0] Alkaizer's Bear Titan SSF HC",
+     "url": "https://mobalytics.gg/poe-2/profile/alkaizerx/builds/1-0-alkaizer-s-bear-titan-ssfhc"
     }
    ],
    "items": [
