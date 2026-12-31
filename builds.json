@@ -1,754 +1,825 @@
 {
- "checked": "30 Dec 2026, 10:44",
- "note": "Updated top 10 shares, added Knight gear and new guide links for Knight, Infiltrator and Titan; a few Mobalytics pages could not be opened.",
- "builds": [
-  {
-   "cls": "monk",
-   "guides": [
+  "checked": "31 Dec 2026, 10:43",
+  "note": "Updated top 10 shares and added new gear and guides for Gemling Legionnaire, Titan and Acolyte of Chayula; three Mobalytics pages could not be opened.",
+  "builds": [
     {
-     "title": "Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)",
-     "url": "https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter"
+      "cls": "monk",
+      "guides": [
+        {
+          "title": "Perma Eclipse Dagger Acolyte of Chayula League Starter (Shades)",
+          "url": "https://mobalytics.gg/poe-2/builds/perma-eclipse-shades-acolyte-of-chayula-league-starter"
+        },
+        {
+          "title": "Tornado Sprinkler Acolyte of Chayula",
+          "url": "https://mobalytics.gg/poe-2/builds/dreamcore-tornado-sprinkler"
+        },
+        {
+          "title": "[1.0] Acolyte of Decay ENDGAME BUILD GUIDE",
+          "url": "https://mobalytics.gg/poe-2/builds/acolyte-of-decay-whirling-blades"
+        },
+        {
+          "title": "Zero Button Autobomber - Radiance Elemental Discharge",
+          "url": "https://mobalytics.gg/poe-2/builds/dante00151-acolyte-of-chayula-radiance-autobomber"
+        },
+        {
+          "title": "Explosive Chayula Blades (1-Shot Bosses)",
+          "url": "https://mobalytics.gg/poe-2/builds/fastaf-explosive-chayula-blades"
+        }
+      ],
+      "items": [],
+      "name": "Acolyte of Chayula",
+      "share": 10.6,
+      "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados; also Whirling Blades, Dreamer's Wrath, Radiance with Elemental Discharge",
+      "uniques": [
+        "Brutus' Lead Sprinkler",
+        "Benevolence",
+        "Blackflame",
+        "Widowhail",
+        "Radiant Grief",
+        "Blueflame Bracers",
+        "Original Sin",
+        "Fireflower",
+        "Kaom's Heart",
+        "Sunsplinter"
+      ]
     },
     {
-     "title": "Tornado Sprinkler Acolyte of Chayula",
-     "url": "https://mobalytics.gg/poe-2/builds/dreamcore-tornado-sprinkler"
+      "cls": "huntress",
+      "guides": [
+        {
+          "title": "TANKY Lightning Spear Amazon",
+          "url": "https://mobalytics.gg/poe-2/builds/tanky-lightning-spear-amazon"
+        }
+      ],
+      "items": [
+        "Akoyan Spear",
+        "Lunar Amulet",
+        "Gold Amulet",
+        "Breach Ring",
+        "Gold Ring",
+        "Prismatic Ring",
+        "Time-Lost Sapphire"
+      ],
+      "name": "Amazon",
+      "share": 0.53,
+      "skills": "Lightning Spear, Primal Strikes",
+      "uniques": [
+        "Essentia Sanguis",
+        "Heart of the Well",
+        "Controlled Metamorphosis",
+        "From Nothing",
+        "The Black Insignia",
+        "Headhunter",
+        "Ingenuity",
+        "Olroth's Resolve",
+        "Shavronne's Satchel",
+        "Sacred Flame",
+        "Guiding Palm of the Eye",
+        "Polcirkeln"
+      ]
     },
     {
-     "title": "[1.0] Acolyte of Decay ENDGAME BUILD GUIDE",
-     "url": "https://mobalytics.gg/poe-2/builds/acolyte-of-decay-whirling-blades"
+      "cls": "shadow",
+      "guides": [
+        {
+          "title": "Perma Eclipse Dagger Assassin Leveling & Endgame Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/scorpius-shadow-league-starter"
+        },
+        {
+          "title": "The Infinite Eclipse Reapers Touch Assassin (End Game Build Guide)",
+          "url": "https://mobalytics.gg/poe-2/builds/infinite-eclipse-reapers-touch-assassin-end-game-build-guide"
+        },
+        {
+          "title": "SPUD'S Poison Assassin [1.0] - 4M+ DPS Endgame Build",
+          "url": "https://mobalytics.gg/poe-2/builds/spud-the-king-poison-viper-strike-shadow-endgame-build"
+        },
+        {
+          "title": "Lolcohol Whirling Blades Assassin - Min-Maxed",
+          "url": "https://mobalytics.gg/poe-2/builds/whirling-blades-assassin-endgame-build"
+        },
+        {
+          "title": "Shadow Assassin Daggers Leveling to Endgame",
+          "url": "https://mobalytics.gg/poe-2/profile/m1py/builds/shadow-leveling-build-1-0"
+        },
+        {
+          "title": "[1.0] Shadow Eclipse Assassin League Starter to End Game",
+          "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter?weaponSet=set1"
+        }
+      ],
+      "items": [
+        "Crescent Dagger",
+        "Daggerfoot Shoes",
+        "Sleek Jacket",
+        "Freebooter Cap",
+        "Gladiatorial Helm",
+        "Plate Piercer",
+        "Ornate Knife",
+        "Spectral Kris",
+        "Storm Dagger",
+        "Ritual Dagger"
+      ],
+      "name": "Assassin",
+      "share": 5.2,
+      "skills": "Blade of Night, Eclipse, Viper Strike, Shroud; also Whirling Blades",
+      "uniques": [
+        "Mageblood",
+        "Vestige of Darkness",
+        "Cospri's Will",
+        "Snakebite"
+      ]
+    },
+    {
+      "cls": "witch",
+      "guides": [
+        {
+          "title": "Doom Toads Bloodmage",
+          "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-doom-toads-bloodmage"
+        }
+      ],
+      "items": [],
+      "name": "Blood Mage",
+      "share": 3.01,
+      "skills": "Elemental Weakness, Doedre's Undoing, Imminent Doom",
+      "uniques": [
+        "Windscream",
+        "Fireflower",
+        "Sunsplinter",
+        "Heart of the Well",
+        "Pale Sovereign's Demand"
+      ]
+    },
+    {
+      "cls": "sorceress",
+      "guides": [
+        {
+          "title": "CoA Comet Chronomancer",
+          "url": "https://mobalytics.gg/poe-2/builds/cold-cast-on-crit-archmage-paintmaster"
+        }
+      ],
+      "items": [],
+      "name": "Chronomancer",
+      "share": 0.92,
+      "skills": "Frostbolt, Frost Wall, Cast on Critical Comet, Time Freeze",
+      "uniques": [
+        "The Everlasting Gaze",
+        "Arvil's Wheel",
+        "Crest of Ardura",
+        "Snakepit",
+        "Controlled Metamorphosis"
+      ]
+    },
+    {
+      "cls": "ranger",
+      "guides": [
+        {
+          "title": "Fubgun Ice Shot Deadeye",
+          "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
+        },
+        {
+          "title": "Flame of Hope Ice Shot Deadeye",
+          "url": "https://mobalytics.gg/poe-2/profile/ds_lily/builds/1-0-ice-shot-deadeye-live-character"
+        },
+        {
+          "title": "[1.0] Deadeye Xbow Leveling by Bigdaddy - League Starter to Endgame",
+          "url": "https://mobalytics.gg/poe-2/builds/big-daddy-deadeye-crossbow-levelling"
+        }
+      ],
+      "items": [
+        "Obliterator Bow",
+        "Warmonger Bow",
+        "Subterfuge Mask"
+      ],
+      "name": "Deadeye",
+      "share": 4.9,
+      "skills": "Ice Shot, Snipe",
+      "uniques": [
+        "Headhunter",
+        "Heart of the Well",
+        "Windripper",
+        "Leopold's Applause"
+      ]
+    },
+    {
+      "cls": "sorceress",
+      "guides": [
+        {
+          "title": "CoA Comet Disciple of Varashta",
+          "url": "https://mobalytics.gg/poe-2/builds/comet-disciple-of-varashta"
+        }
+      ],
+      "items": [
+        "Chiming Staff",
+        "Thawing Charm"
+      ],
+      "name": "Disciple of Varashta",
+      "share": 0.79,
+      "skills": "Comet, Ice Nova, Frost Bomb",
+      "uniques": [
+        "Effigy of Cruelty",
+        "Waveshaper",
+        "Nascent Hope",
+        "Forsaken Bangle",
+        "Blueflame Bracers"
+      ]
+    },
+    {
+      "cls": "mercenary",
+      "guides": [
+        {
+          "title": "2-Button Tanky Ignite Gemling (Incendiary Shot + Oil Grenade)",
+          "url": "https://mobalytics.gg/poe-2/builds/phandrel-gemling-incendiary-shot"
+        },
+        {
+          "title": "Ignite Grenade Gemling",
+          "url": "https://mobalytics.gg/poe-2/builds/redviles-ignite-grenade-gemling"
+        },
+        {
+          "title": "Rage Stacking Fire Cyclone Gemling Legionnaire 1.0",
+          "url": "https://mobalytics.gg/poe-2/profile/fierce-sun-jrseg0/builds/gemling-legionnaire-cyclone-build-guide-1-0"
+        },
+        {
+          "title": "[1.0] Permafrost Fragmentation Gemling",
+          "url": "https://mobalytics.gg/poe-2/builds/phandrel-gemling-permafrost-fragmentation"
+        },
+        {
+          "title": "Oro's Eviscerate: Gemling ver (Endgame Only) 1.0",
+          "url": "https://mobalytics.gg/poe-2/profile/slaydra-155vo5/builds/oro-s-eviscerate-mercenary-ver-endgame-only-1-0-s-tier-build"
+        },
+        {
+          "title": "Radiant Grief Gemling",
+          "url": "https://mobalytics.gg/poe-2/profile/emi/builds/radiant-grief-gemling-righteous-fire-in-poe2"
+        }
+      ],
+      "items": [
+        "Infernal Crossbow",
+        "Ultimate Life Flask",
+        "Tasalian Greaves"
+      ],
+      "name": "Gemling Legionnaire",
+      "share": 4.1,
+      "skills": "Incendiary Shot, Oil Grenade, Fire Cyclone; also Permafrost Bolts, Fragmentation Rounds, Flameblast, Infernal Step",
+      "uniques": [
+        "Belly of the Beast",
+        "Defiance of Destiny",
+        "Redemption",
+        "Undying Hate",
+        "Abyssus",
+        "Cloak of Flame",
+        "Xoph's Blood",
+        "Polcirkeln",
+        "The Pandemonius",
+        "Hyrri's Ire",
+        "Oro's Sacrifice",
+        "Bloodbarrier",
+        "Radiant Grief",
+        "Chernobog's Pillar",
+        "Aegis Aurora",
+        "Fireflower",
+        "Solerai's Radiance",
+        "Molten Tenet",
+        "Ashcaller",
+        "Runeseeker's Call",
+        "Loreweave",
+        "Morior Invictus",
+        "Darkness Enthroned",
+        "Mageblood",
+        "Headhunter",
+        "Kalandra's Touch"
+      ]
+    },
+    {
+      "cls": "witch",
+      "guides": [
+        {
+          "title": "ED Contagion Infernalist League Starter",
+          "url": "https://mobalytics.gg/poe-2/profile/deadrabb1t/builds/1-0-edc-blackflame-infernalist-league-starter-level-1-to-endgame"
+        },
+        {
+          "title": "[1.0] Infernalist 0-Button Tornado Loop Build Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-infernalist-0-button-loop-build-guide"
+        },
+        {
+          "title": "Infernalist Arc Mage",
+          "url": "https://mobalytics.gg/poe-2/profile/onemanaleft/builds/infernalist-arc-mage"
+        }
+      ],
+      "items": [
+        "Siphoning Wand",
+        "Feathered Raiment",
+        "Dueling Wand"
+      ],
+      "name": "Infernalist",
+      "share": 6.4,
+      "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage, Arc and Comet",
+      "uniques": [
+        "Byrnabas",
+        "Blueflame Bracers"
+      ]
+    },
+    {
+      "cls": "shadow",
+      "guides": [
+        {
+          "title": "MrRonit's Viper Strike Infiltrator League Starter",
+          "url": "https://mobalytics.gg/poe-2/builds/mrronit-s-viper-strike-infiltrator"
+        },
+        {
+          "title": "Allie's Spacebar Only Str Stacking Autobomber Infiltrator",
+          "url": "https://mobalytics.gg/poe-2/builds/allie-s-trapper-starting-guide"
+        },
+        {
+          "title": "Lolcohol - Whirling Blades Infiltrator",
+          "url": "https://mobalytics.gg/poe-2/builds/lolcohol-shadow-league-starter"
+        },
+        {
+          "title": "[1.0] Shadow League Starter (Peuget2)",
+          "url": "https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter"
+        },
+        {
+          "title": "Poison Dagger Infiltrator",
+          "url": "https://mobalytics.gg/poe-2/builds/path-of-evening-poison-dagger-infiltrator"
+        },
+        {
+          "title": "[1.0] Waggle Whirling Blades Infiltrator",
+          "url": "https://mobalytics.gg/poe-2/profile/waggle/builds/1-0-impale-daggers-infiltrator?weaponSet=set1&ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2Cdefault-variant"
+        },
+        {
+          "title": "[1.0] Blade of Night Infiltrator - League Start to Endgame",
+          "url": "https://mobalytics.gg/poe-2/profile/peuget2/builds/shadow-starter-plans-peuget2"
+        }
+      ],
+      "items": [],
+      "name": "Infiltrator",
+      "share": 6.4,
+      "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades, Blade of Night",
+      "uniques": [
+        "Brutus' Lead Sprinkler",
+        "Morior Invictus"
+      ]
+    },
+    {
+      "cls": "monk",
+      "guides": [
+        {
+          "title": "SPIN TO WIN - Whirling Assault Invoker Monk",
+          "url": "https://mobalytics.gg/poe-2/builds/spin-to-win-whirling-assault-invoker-monk"
+        },
+        {
+          "title": "ENDGAME ICE Monk [1.0] by SPUD",
+          "url": "https://mobalytics.gg/poe-2/builds/spud-the-king-monk-ice-endgame"
+        }
+      ],
+      "items": [],
+      "name": "Invoker",
+      "share": 0.31,
+      "skills": "Whirling Assault, Charged Staff; also Ice Strike, Tempest Bell, Shattering Palm",
+      "uniques": [
+        "Heart of the Well",
+        "Against the Darkness",
+        "Megalomaniac"
+      ]
+    },
+    {
+      "cls": "duelist",
+      "guides": [
+        {
+          "title": "Jorgen's Strength Stacking Squire Knight",
+          "url": "https://mobalytics.gg/poe-2/builds/strength-stacking-squire-knight"
+        },
+        {
+          "title": "Pillar Squire Knight (German)",
+          "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-pillar-squire-knight-german"
+        },
+        {
+          "title": "Whirling Assault Squire",
+          "url": "https://mobalytics.gg/poe-2/builds/ruetoo-whirling-assault-squire-knight"
+        },
+        {
+          "title": "Allie's Squire Aurabot Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/allie-s-squire-aurabot-guide"
+        },
+        {
+          "title": "1.5 Million DPS 236% MS Squire & Knight Level + Endgame Builds",
+          "url": "https://mobalytics.gg/poe-2/profile/mattjestic-multigaming/builds/knight"
+        },
+        {
+          "title": "Duelist / Knight Bloody Charged Slash (End Game)",
+          "url": "https://mobalytics.gg/poe-2/profile/slaydra-155vo5/builds/duelist-knight-bloody-charged-slash-end-game-t15-delete-boss-ultra-tanky-non-budget"
+        }
+      ],
+      "items": [
+        "Revered Vestments"
+      ],
+      "name": "Knight",
+      "share": 9.1,
+      "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
+      "uniques": [
+        "Brutus' Lead Sprinkler",
+        "Pillar of the Caged God",
+        "Greentusk",
+        "Irongrasp",
+        "Crown of Eyes",
+        "The Hallowed Monarch",
+        "Svalinn",
+        "Trampletoe",
+        "The Master's Reach",
+        "Aegis Aurora",
+        "Geofri's Sanctuary",
+        "Abyssus",
+        "Bristleboar",
+        "Chernobog's Pillar",
+        "Blood Price"
+      ]
+    },
+    {
+      "cls": "witch",
+      "guides": [
+        {
+          "title": "ED Contagion Lich League Starter",
+          "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
+        },
+        {
+          "title": "Plants Abyssal Lich League Starter (Level 1 to Endgame)",
+          "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t"
+        }
+      ],
+      "items": [],
+      "name": "Lich",
+      "share": 1.82,
+      "skills": "Essence Drain, Contagion, Dark Effigy",
+      "uniques": [
+        "Atziri's Disdain"
+      ]
+    },
+    {
+      "cls": "monk",
+      "guides": [
+        {
+          "title": "Whirling Trinity Martial Artist Monk",
+          "url": "https://mobalytics.gg/poe-2/builds/martial-artist-monk-build-league-starter-to-endgame"
+        },
+        {
+          "title": "[1.0] MrRonit's Ice Strike Levelling + Endgame (Hollow Palm - Budget Friendly)",
+          "url": "https://mobalytics.gg/poe-2/builds/lightning-leveling-mrronit"
+        }
+      ],
+      "items": [
+        "Alpha Talisman",
+        "Sleek Jacket",
+        "Absent Amulet"
+      ],
+      "name": "Martial Artist",
+      "share": 1.08,
+      "skills": "Whirling Assault, Hollow Form, Tempest Bell; also Ice Strike",
+      "uniques": [
+        "Shavronne's Satchel",
+        "Mageblood"
+      ]
+    },
+    {
+      "cls": "duelist",
+      "guides": [
+        {
+          "title": "Definitiv Guide to Eviscerate Master at Arms",
+          "url": "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/definitiv-guide-to-eviscerate-master-at-arms-1-0"
+        },
+        {
+          "title": "Stormlord Duelist - Early Endgame To Pinnacle",
+          "url": "https://mobalytics.gg/poe-2/builds/imortilize-storm-lord-duelist-endgame"
+        },
+        {
+          "title": "1.0 Explosive Bleed Master At Arms Duelist",
+          "url": "https://mobalytics.gg/poe-2/builds/p4wnyhofs-explosive-bleed-master-at-arms-duelist"
+        },
+        {
+          "title": "[1.0] Cyclone / Charged Slash - Master At Arms Duelist Build - League Starter to Endgame",
+          "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter"
+        },
+        {
+          "title": "Definitiv Guide to Eviscerate Master at Arms",
+          "url": "https://mobalytics.gg/poe-2/builds/definitiv-master-at-arms-eviscerate"
+        },
+        {
+          "title": "[1.0] Master At Arms Maces",
+          "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one"
+        },
+        {
+          "title": "Ulfhednar Duelist League Starter",
+          "url": "https://mobalytics.gg/poe-2/builds/ulfhednar-duelist-league-starter"
+        },
+        {
+          "title": "Raxx's 1.0 Eviscerate Master at Arms Leveling & Endgame Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/raxxanterax-eviscerate-master-at-arms-guide"
+        }
+      ],
+      "items": [
+        "Holy Longsword",
+        "Greatsword",
+        "Iron Ring"
+      ],
+      "name": "Master at Arms",
+      "share": 23.1,
+      "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter",
+      "uniques": [
+        "Greentusk",
+        "Amor Mandragora",
+        "Blood Price",
+        "Arvil's Wheel",
+        "Mageblood",
+        "Constricting Command",
+        "Pragmatism",
+        "Oro's Sacrifice"
+      ]
+    },
+    {
+      "cls": "druid",
+      "guides": [
+        {
+          "title": "Raxx's 1.0 Plant Oracle Druid Endgame Build Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide"
+        },
+        {
+          "title": "[1.0] MEGA PLANTS COC ENDGAME BUILD",
+          "url": "https://mobalytics.gg/poe-2/builds/scorps-plants-coc-endgame-guide-scorpius"
+        }
+      ],
+      "items": [
+        "Chiming Staff"
+      ],
+      "name": "Oracle",
+      "share": 0.53,
+      "skills": "Entangle, Thrashing Vines, Cast on Critical Thunderstorm",
+      "uniques": [
+        "Screamcatcher"
+      ]
+    },
+    {
+      "cls": "ranger",
+      "guides": [
+        {
+          "title": "Ky's Poison Blade Vortex Pathfinder",
+          "url": "https://mobalytics.gg/poe-2/builds/acidic-concoction-pathfinder"
+        }
+      ],
+      "items": [],
+      "name": "Pathfinder",
+      "share": 1.94,
+      "skills": "Acidic Concoction, Blade Vortex, Poisonburst Arrow",
+      "uniques": [
+        "Plaguefinger",
+        "The Wanderer"
+      ]
+    },
+    {
+      "cls": "huntress",
+      "guides": [
+        {
+          "title": "Gloomswarm Ritualist",
+          "url": "https://mobalytics.gg/poe-2/builds/gloomswarm-ritualist"
+        },
+        {
+          "title": "Pohx's Radiant Grief Ritualist",
+          "url": "https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist"
+        },
+        {
+          "title": "Radiant Grief Righteous Fire Ritualist",
+          "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
+        }
+      ],
+      "items": [],
+      "name": "Ritualist",
+      "share": 6.2,
+      "skills": "Queen's Procession, Shadow Illusion; also Radiance",
+      "uniques": [
+        "Gloomform",
+        "Legionstride",
+        "Chernobog's Pillar",
+        "Nightscale",
+        "Fellflight",
+        "Arvil's Wheel",
+        "Winter's Bite",
+        "Treefingers",
+        "The Vertex",
+        "Mageblood",
+        "Pale Sovereign's Demand",
+        "Radiant Grief",
+        "Fireflower",
+        "Blackflame",
+        "Cracklecreep",
+        "Solerai's Radiance",
+        "Svalinn",
+        "Runeseeker's Call",
+        "Guiding Palm of the Heart"
+      ]
+    },
+    {
+      "cls": "druid",
+      "guides": [
+        {
+          "title": "Radiance shaman - walking simulator 1.0",
+          "url": "https://mobalytics.gg/poe-2/builds/exfluent-radiance-shaman-walking-simulator"
+        }
+      ],
+      "items": [
+        "Ruby Charm"
+      ],
+      "name": "Shaman",
+      "share": 1.63,
+      "skills": "Radiance, Blazing Glare, Thunderstorm, Flameblast",
+      "uniques": [
+        "Radiant Grief",
+        "Runeseeker's Call",
+        "Cracklecreep",
+        "Fireflower",
+        "Cloak of Flame",
+        "Solerai's Radiance"
+      ]
+    },
+    {
+      "cls": "warrior",
+      "guides": [
+        {
+          "title": "SSF Fire Spin2Win Smith of Kitava",
+          "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
+        },
+        {
+          "title": "Fire Spell on Hit Builds",
+          "url": "https://mobalytics.gg/poe-2/builds/fire-dragon-smith-of-kitava"
+        }
+      ],
+      "items": [
+        "Plate Belt"
+      ],
+      "name": "Smith of Kitava",
+      "share": 1.23,
+      "skills": "Cyclone, Fire Spell on Hit, Detonate Dead",
+      "uniques": [
+        "Molten Tenet",
+        "Shavronne's Satchel"
+      ]
+    },
+    {
+      "cls": "huntress",
+      "guides": [
+        {
+          "title": "AoElena's Boss Baddie Zoo (Spiritwalker)",
+          "url": "https://mobalytics.gg/poe-2/profile/aoelena/builds/aoelena-s-spiritwalker-boss-tamer"
+        }
+      ],
+      "items": [],
+      "name": "Spirit Walker",
+      "share": 2.3,
+      "skills": "Tame Beast companions, Whirling Slash, Lightning Spear",
+      "uniques": [
+        "Sylvan's Effigy",
+        "Trenchtimbre",
+        "Starkonja's Head",
+        "Enfolding Dawn",
+        "The Infinite Pursuit",
+        "Valako's Roar",
+        "Lavianga's Spirits"
+      ]
+    },
+    {
+      "cls": "sorceress",
+      "guides": [
+        {
+          "title": "Spark Comet Stormweaver - Ultimate Endgame Guide",
+          "url": "https://mobalytics.gg/poe-2/builds/spark-comet-stormweaver-endgame-guide"
+        }
+      ],
+      "items": [
+        "Chiming Staff"
+      ],
+      "name": "Stormweaver",
+      "share": 2,
+      "skills": "Spark, Comet, Orb of Storms",
+      "uniques": [
+        "Call of the Brotherhood",
+        "Blueflame Bracers"
+      ]
+    },
+    {
+      "cls": "mercenary",
+      "guides": [
+        {
+          "title": "1.0 Tactician Buff stacker",
+          "url": "https://mobalytics.gg/poe-2/builds/ruetoo-tactician-mirage"
+        }
+      ],
+      "items": [],
+      "name": "Tactician",
+      "share": 1.61,
+      "skills": "Glacial Lance, Engage",
+      "uniques": [
+        "Painter's Servant",
+        "Belly of the Beast",
+        "Greentusk",
+        "Riptide"
+      ]
+    },
+    {
+      "cls": "warrior",
+      "guides": [
+        {
+          "title": "Behemoth - Aftershock/Armour Stacking Titan",
+          "url": "https://mobalytics.gg/poe-2/builds/carnarius-behemoth-aftershock-armour-stacking-titan"
+        },
+        {
+          "title": "[1.0] Stampede Titan + Boss Melter - Budget Friendly",
+          "url": "https://mobalytics.gg/poe-2/builds/stampede-warrior-kingkongor"
+        },
+        {
+          "title": "Ulf's Titan Sunder Slammer",
+          "url": "https://mobalytics.gg/poe-2/builds/titan-sunder-slammer-ulfhednar"
+        },
+        {
+          "title": "[1.0] Ancestral Bear Titan",
+          "url": "https://mobalytics.gg/poe-2/builds/dreamcore-bear-slams-titan"
+        },
+        {
+          "title": "[1.0] Alkaizer's Bear Titan SSF HC",
+          "url": "https://mobalytics.gg/poe-2/profile/alkaizerx/builds/1-0-alkaizer-s-bear-titan-ssfhc"
+        },
+        {
+          "title": "[1.0] Jorgen's Anchor Drop Tidebreaker Titan",
+          "url": "https://mobalytics.gg/poe-2/profile/jorgen/builds/1-0-jorgen-s-anchor-drop-tidebreaker-titan"
+        },
+        {
+          "title": "Oro's Eviscerate: Titan ver (Endgame Only) 1.0",
+          "url": "https://mobalytics.gg/poe-2/profile/slaydra-155vo5/builds/oro-s-eviscerate-warrior-titan-ver-endgame-only-1-0-s-tier-build"
+        }
+      ],
+      "items": [
+        "Maji Talisman"
+      ],
+      "name": "Titan",
+      "share": 3.9,
+      "skills": "Sunder, Earthshatter; also Stampede, Furious Slam (bear), Anchor Drop, Infernal Step",
+      "uniques": [
+        "Blood Price",
+        "Loreweave",
+        "Xoph's Blood",
+        "Mageblood",
+        "Thrillsteel",
+        "Sadist's Mercy",
+        "Constricting Command",
+        "Ingenuity",
+        "Ryslatha's Coil",
+        "Heart of the Well",
+        "Amor Mandragora",
+        "Bhatair's Vengeance",
+        "Tidebreaker",
+        "Sine Aequo",
+        "The Leviathan",
+        "Oro's Sacrifice",
+        "Bloodbarrier"
+      ]
+    },
+    {
+      "cls": "warrior",
+      "guides": [
+        {
+          "title": "Cyclone / Explosive Armour Breaker Warbringer",
+          "url": "https://mobalytics.gg/poe-2/builds/cyclone-armour-break-warbringer-warrior-build-league-starter"
+        }
+      ],
+      "items": [],
+      "name": "Warbringer",
+      "share": 0.44,
+      "skills": "Cyclone, Gladiator's Prowess, Engage",
+      "uniques": [
+        "Greentusk",
+        "Birth of Fury"
+      ]
+    },
+    {
+      "cls": "mercenary",
+      "guides": [
+        {
+          "title": "Pohx's Permafrost SSF Witchhunter",
+          "url": "https://mobalytics.gg/poe-2/builds/pohx-shatter-tactician"
+        }
+      ],
+      "items": [
+        "Dyad Crossbow",
+        "Gemini Crossbow",
+        "Twin Crossbow",
+        "Desolate Crossbow"
+      ],
+      "name": "Witchhunter",
+      "share": 0.45,
+      "skills": "Permafrost Bolts, Fragmentation Rounds",
+      "uniques": [
+        "Sine Aequo",
+        "Heatshiver",
+        "Constricting Command",
+        "Hyrri's Ire",
+        "The Pandemonius",
+        "Yoke of Suffering",
+        "Headhunter",
+        "Heart of the Well"
+      ]
     }
-   ],
-   "items": [],
-   "name": "Acolyte of Chayula",
-   "share": 10.7,
-   "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados; also Whirling Blades, Dreamer's Wrath",
-   "uniques": [
-    "Brutus' Lead Sprinkler",
-    "Benevolence",
-    "Blackflame",
-    "Widowhail"
-   ]
-  },
-  {
-   "cls": "huntress",
-   "guides": [
-    {
-     "title": "TANKY Lightning Spear Amazon",
-     "url": "https://mobalytics.gg/poe-2/builds/tanky-lightning-spear-amazon"
-    }
-   ],
-   "items": [
-    "Akoyan Spear",
-    "Lunar Amulet",
-    "Gold Amulet",
-    "Breach Ring",
-    "Gold Ring",
-    "Prismatic Ring",
-    "Time-Lost Sapphire"
-   ],
-   "name": "Amazon",
-   "share": 0.53,
-   "skills": "Lightning Spear, Primal Strikes",
-   "uniques": [
-    "Essentia Sanguis",
-    "Heart of the Well",
-    "Controlled Metamorphosis",
-    "From Nothing",
-    "The Black Insignia",
-    "Headhunter",
-    "Ingenuity",
-    "Olroth's Resolve",
-    "Shavronne's Satchel",
-    "Sacred Flame",
-    "Guiding Palm of the Eye",
-    "Polcirkeln"
-   ]
-  },
-  {
-   "cls": "shadow",
-   "guides": [
-    {
-     "title": "Perma Eclipse Dagger Assassin Leveling & Endgame Guide",
-     "url": "https://mobalytics.gg/poe-2/builds/scorpius-shadow-league-starter"
-    },
-    {
-     "title": "The Infinite Eclipse Reapers Touch Assassin (End Game Build Guide)",
-     "url": "https://mobalytics.gg/poe-2/builds/infinite-eclipse-reapers-touch-assassin-end-game-build-guide"
-    },
-    {
-     "title": "SPUD'S Poison Assassin [1.0] - 4M+ DPS Endgame Build",
-     "url": "https://mobalytics.gg/poe-2/builds/spud-the-king-poison-viper-strike-shadow-endgame-build"
-    },
-    {
-     "title": "Lolcohol Whirling Blades Assassin - Min-Maxed",
-     "url": "https://mobalytics.gg/poe-2/builds/whirling-blades-assassin-endgame-build"
-    },
-    {
-     "title": "Shadow Assassin Daggers Leveling to Endgame",
-     "url": "https://mobalytics.gg/poe-2/profile/m1py/builds/shadow-leveling-build-1-0"
-    },
-    {
-     "title": "[1.0] Shadow Eclipse Assassin League Starter to End Game",
-     "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter?weaponSet=set1"
-    }
-   ],
-   "items": [
-    "Crescent Dagger",
-    "Daggerfoot Shoes",
-    "Sleek Jacket",
-    "Freebooter Cap",
-    "Gladiatorial Helm",
-    "Plate Piercer",
-    "Ornate Knife",
-    "Spectral Kris",
-    "Storm Dagger",
-    "Ritual Dagger"
-   ],
-   "name": "Assassin",
-   "share": 5.3,
-   "skills": "Blade of Night, Eclipse, Viper Strike, Shroud; also Whirling Blades",
-   "uniques": [
-    "Mageblood",
-    "Vestige of Darkness",
-    "Cospri's Will",
-    "Snakebite"
-   ]
-  },
-  {
-   "cls": "witch",
-   "guides": [
-    {
-     "title": "Doom Toads Bloodmage",
-     "url": "https://mobalytics.gg/poe-2/builds/deadrabbit-doom-toads-bloodmage"
-    }
-   ],
-   "items": [],
-   "name": "Blood Mage",
-   "share": 3.01,
-   "skills": "Elemental Weakness, Doedre's Undoing, Imminent Doom",
-   "uniques": [
-    "Windscream",
-    "Fireflower",
-    "Sunsplinter",
-    "Heart of the Well",
-    "Pale Sovereign's Demand"
-   ]
-  },
-  {
-   "cls": "sorceress",
-   "guides": [
-    {
-     "title": "CoA Comet Chronomancer",
-     "url": "https://mobalytics.gg/poe-2/builds/cold-cast-on-crit-archmage-paintmaster"
-    }
-   ],
-   "items": [],
-   "name": "Chronomancer",
-   "share": 0.92,
-   "skills": "Frostbolt, Frost Wall, Cast on Critical Comet, Time Freeze",
-   "uniques": [
-    "The Everlasting Gaze",
-    "Arvil's Wheel",
-    "Crest of Ardura",
-    "Snakepit",
-    "Controlled Metamorphosis"
-   ]
-  },
-  {
-   "cls": "ranger",
-   "guides": [
-    {
-     "title": "Fubgun Ice Shot Deadeye",
-     "url": "https://mobalytics.gg/poe-2/builds/ice-shot-deadeye"
-    },
-    {
-     "title": "Flame of Hope Ice Shot Deadeye",
-     "url": "https://mobalytics.gg/poe-2/profile/ds_lily/builds/1-0-ice-shot-deadeye-live-character"
-    }
-   ],
-   "items": [
-    "Obliterator Bow",
-    "Warmonger Bow",
-    "Subterfuge Mask"
-   ],
-   "name": "Deadeye",
-   "share": 5,
-   "skills": "Ice Shot, Snipe",
-   "uniques": [
-    "Headhunter",
-    "Heart of the Well",
-    "Windripper",
-    "Leopold's Applause"
-   ]
-  },
-  {
-   "cls": "sorceress",
-   "guides": [
-    {
-     "title": "CoA Comet Disciple of Varashta",
-     "url": "https://mobalytics.gg/poe-2/builds/comet-disciple-of-varashta"
-    }
-   ],
-   "items": [
-    "Chiming Staff",
-    "Thawing Charm"
-   ],
-   "name": "Disciple of Varashta",
-   "share": 0.79,
-   "skills": "Comet, Ice Nova, Frost Bomb",
-   "uniques": [
-    "Effigy of Cruelty",
-    "Waveshaper",
-    "Nascent Hope",
-    "Forsaken Bangle",
-    "Blueflame Bracers"
-   ]
-  },
-  {
-   "cls": "mercenary",
-   "guides": [
-    {
-     "title": "2-Button Tanky Ignite Gemling (Incendiary Shot + Oil Grenade)",
-     "url": "https://mobalytics.gg/poe-2/builds/phandrel-gemling-incendiary-shot"
-    },
-    {
-     "title": "Ignite Grenade Gemling",
-     "url": "https://mobalytics.gg/poe-2/builds/redviles-ignite-grenade-gemling"
-    },
-    {
-     "title": "Rage Stacking Fire Cyclone Gemling Legionnaire 1.0",
-     "url": "https://mobalytics.gg/poe-2/profile/fierce-sun-jrseg0/builds/gemling-legionnaire-cyclone-build-guide-1-0"
-    }
-   ],
-   "items": [
-    "Infernal Crossbow",
-    "Ultimate Life Flask"
-   ],
-   "name": "Gemling Legionnaire",
-   "share": 4.1,
-   "skills": "Incendiary Shot, Oil Grenade; also Rage Stacking Fire Cyclone",
-   "uniques": [
-    "Belly of the Beast",
-    "Defiance of Destiny",
-    "Redemption",
-    "Undying Hate",
-    "Abyssus",
-    "Cloak of Flame",
-    "Xoph's Blood"
-   ]
-  },
-  {
-   "cls": "witch",
-   "guides": [
-    {
-     "title": "ED Contagion Infernalist League Starter",
-     "url": "https://mobalytics.gg/poe-2/profile/deadrabb1t/builds/1-0-edc-blackflame-infernalist-league-starter-level-1-to-endgame"
-    },
-    {
-     "title": "[1.0] Infernalist 0-Button Tornado Loop Build Guide",
-     "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-infernalist-0-button-loop-build-guide"
-    },
-    {
-     "title": "Infernalist Arc Mage",
-     "url": "https://mobalytics.gg/poe-2/profile/onemanaleft/builds/infernalist-arc-mage"
-    }
-   ],
-   "items": [
-    "Siphoning Wand",
-    "Feathered Raiment",
-    "Dueling Wand"
-   ],
-   "name": "Infernalist",
-   "share": 6.3,
-   "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage, Arc and Comet",
-   "uniques": [
-    "Byrnabas",
-    "Blueflame Bracers"
-   ]
-  },
-  {
-   "cls": "shadow",
-   "guides": [
-    {
-     "title": "MrRonit's Viper Strike Infiltrator League Starter",
-     "url": "https://mobalytics.gg/poe-2/builds/mrronit-s-viper-strike-infiltrator"
-    },
-    {
-     "title": "Allie's Spacebar Only Str Stacking Autobomber Infiltrator",
-     "url": "https://mobalytics.gg/poe-2/builds/allie-s-trapper-starting-guide"
-    },
-    {
-     "title": "Lolcohol - Whirling Blades Infiltrator",
-     "url": "https://mobalytics.gg/poe-2/builds/lolcohol-shadow-league-starter"
-    },
-    {
-     "title": "[1.0] Shadow League Starter (Peuget2)",
-     "url": "https://mobalytics.gg/poe-2/builds/pueget2-shadow-league-starter"
-    },
-    {
-     "title": "Poison Dagger Infiltrator",
-     "url": "https://mobalytics.gg/poe-2/builds/path-of-evening-poison-dagger-infiltrator"
-    },
-    {
-     "title": "[1.0] Waggle Whirling Blades Infiltrator",
-     "url": "https://mobalytics.gg/poe-2/profile/waggle/builds/1-0-impale-daggers-infiltrator?weaponSet=set1&ws-ngf5-f7d82102-7e77-4a44-ad24-33b67e8ae7bf=activeVariantId%2Cdefault-variant"
-    }
-   ],
-   "items": [],
-   "name": "Infiltrator",
-   "share": 6.6,
-   "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades",
-   "uniques": [
-    "Brutus' Lead Sprinkler",
-    "Morior Invictus"
-   ]
-  },
-  {
-   "cls": "monk",
-   "guides": [
-    {
-     "title": "SPIN TO WIN - Whirling Assault Invoker Monk",
-     "url": "https://mobalytics.gg/poe-2/builds/spin-to-win-whirling-assault-invoker-monk"
-    },
-    {
-     "title": "ENDGAME ICE Monk [1.0] by SPUD",
-     "url": "https://mobalytics.gg/poe-2/builds/spud-the-king-monk-ice-endgame"
-    }
-   ],
-   "items": [],
-   "name": "Invoker",
-   "share": 0.31,
-   "skills": "Whirling Assault, Charged Staff; also Ice Strike, Tempest Bell, Shattering Palm",
-   "uniques": [
-    "Heart of the Well",
-    "Against the Darkness",
-    "Megalomaniac"
-   ]
-  },
-  {
-   "cls": "duelist",
-   "guides": [
-    {
-     "title": "Jorgen's Strength Stacking Squire Knight",
-     "url": "https://mobalytics.gg/poe-2/builds/strength-stacking-squire-knight"
-    },
-    {
-     "title": "Pillar Squire Knight (German)",
-     "url": "https://mobalytics.gg/poe-2/profile/lowepe/builds/1-0-pillar-squire-knight-german"
-    },
-    {
-     "title": "Whirling Assault Squire",
-     "url": "https://mobalytics.gg/poe-2/builds/ruetoo-whirling-assault-squire-knight"
-    },
-    {
-     "title": "Allie's Squire Aurabot Guide",
-     "url": "https://mobalytics.gg/poe-2/builds/allie-s-squire-aurabot-guide"
-    },
-    {
-     "title": "1.5 Million DPS 236% MS Squire & Knight Level + Endgame Builds",
-     "url": "https://mobalytics.gg/poe-2/profile/mattjestic-multigaming/builds/knight"
-    },
-    {
-     "title": "Duelist / Knight Bloody Charged Slash (End Game)",
-     "url": "https://mobalytics.gg/poe-2/profile/slaydra-155vo5/builds/duelist-knight-bloody-charged-slash-end-game-t15-delete-boss-ultra-tanky-non-budget"
-    }
-   ],
-   "items": [
-    "Revered Vestments"
-   ],
-   "name": "Knight",
-   "share": 8.7,
-   "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
-   "uniques": [
-    "Brutus' Lead Sprinkler",
-    "Pillar of the Caged God",
-    "Greentusk",
-    "Irongrasp",
-    "Crown of Eyes",
-    "The Hallowed Monarch",
-    "Svalinn",
-    "Trampletoe",
-    "The Master's Reach",
-    "Aegis Aurora",
-    "Geofri's Sanctuary",
-    "Abyssus",
-    "Bristleboar",
-    "Chernobog's Pillar",
-    "Blood Price"
-   ]
-  },
-  {
-   "cls": "witch",
-   "guides": [
-    {
-     "title": "ED Contagion Lich League Starter",
-     "url": "https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit"
-    },
-    {
-     "title": "Plants Abyssal Lich League Starter (Level 1 to Endgame)",
-     "url": "https://mobalytics.gg/poe-2/builds/plants-lich-deadrabb1t"
-    }
-   ],
-   "items": [],
-   "name": "Lich",
-   "share": 1.82,
-   "skills": "Essence Drain, Contagion, Dark Effigy",
-   "uniques": [
-    "Atziri's Disdain"
-   ]
-  },
-  {
-   "cls": "monk",
-   "guides": [
-    {
-     "title": "Whirling Trinity Martial Artist Monk",
-     "url": "https://mobalytics.gg/poe-2/builds/martial-artist-monk-build-league-starter-to-endgame"
-    },
-    {
-     "title": "[1.0] MrRonit's Ice Strike Levelling + Endgame (Hollow Palm - Budget Friendly)",
-     "url": "https://mobalytics.gg/poe-2/builds/lightning-leveling-mrronit"
-    }
-   ],
-   "items": [
-    "Alpha Talisman",
-    "Sleek Jacket",
-    "Absent Amulet"
-   ],
-   "name": "Martial Artist",
-   "share": 1.08,
-   "skills": "Whirling Assault, Hollow Form, Tempest Bell; also Ice Strike",
-   "uniques": [
-    "Shavronne's Satchel",
-    "Mageblood"
-   ]
-  },
-  {
-   "cls": "duelist",
-   "guides": [
-    {
-     "title": "Definitiv Guide to Eviscerate Master at Arms",
-     "url": "https://mobalytics.gg/poe-2/profile/cyclon-definitiv/builds/definitiv-guide-to-eviscerate-master-at-arms-1-0"
-    },
-    {
-     "title": "Stormlord Duelist - Early Endgame To Pinnacle",
-     "url": "https://mobalytics.gg/poe-2/builds/imortilize-storm-lord-duelist-endgame"
-    },
-    {
-     "title": "1.0 Explosive Bleed Master At Arms Duelist",
-     "url": "https://mobalytics.gg/poe-2/builds/p4wnyhofs-explosive-bleed-master-at-arms-duelist"
-    },
-    {
-     "title": "[1.0] Cyclone / Charged Slash - Master At Arms Duelist Build - League Starter to Endgame",
-     "url": "https://mobalytics.gg/poe-2/builds/cyclone-duelist-build-leveling-starter"
-    },
-    {
-     "title": "Definitiv Guide to Eviscerate Master at Arms",
-     "url": "https://mobalytics.gg/poe-2/builds/definitiv-master-at-arms-eviscerate"
-    },
-    {
-     "title": "[1.0] Master At Arms Maces",
-     "url": "https://mobalytics.gg/poe-2/builds/master-at-arms-maces-swords-forge-of-the-molten-one"
-    },
-    {
-     "title": "Ulfhednar Duelist League Starter",
-     "url": "https://mobalytics.gg/poe-2/builds/ulfhednar-duelist-league-starter"
-    }
-   ],
-   "items": [
-    "Holy Longsword",
-    "Greatsword",
-    "Iron Ring"
-   ],
-   "name": "Master at Arms",
-   "share": 22.9,
-   "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter",
-   "uniques": [
-    "Greentusk",
-    "Amor Mandragora",
-    "Blood Price",
-    "Arvil's Wheel",
-    "Mageblood",
-    "Constricting Command",
-    "Pragmatism",
-    "Oro's Sacrifice"
-   ]
-  },
-  {
-   "cls": "druid",
-   "guides": [
-    {
-     "title": "Raxx's 1.0 Plant Oracle Druid Endgame Build Guide",
-     "url": "https://mobalytics.gg/poe-2/builds/plant-druid-oracle-endgame-guide"
-    },
-    {
-     "title": "[1.0] MEGA PLANTS COC ENDGAME BUILD",
-     "url": "https://mobalytics.gg/poe-2/builds/scorps-plants-coc-endgame-guide-scorpius"
-    }
-   ],
-   "items": [
-    "Chiming Staff"
-   ],
-   "name": "Oracle",
-   "share": 0.53,
-   "skills": "Entangle, Thrashing Vines, Cast on Critical Thunderstorm",
-   "uniques": [
-    "Screamcatcher"
-   ]
-  },
-  {
-   "cls": "ranger",
-   "guides": [
-    {
-     "title": "Ky's Poison Blade Vortex Pathfinder",
-     "url": "https://mobalytics.gg/poe-2/builds/acidic-concoction-pathfinder"
-    }
-   ],
-   "items": [],
-   "name": "Pathfinder",
-   "share": 1.94,
-   "skills": "Acidic Concoction, Blade Vortex, Poisonburst Arrow",
-   "uniques": [
-    "Plaguefinger",
-    "The Wanderer"
-   ]
-  },
-  {
-   "cls": "huntress",
-   "guides": [
-    {
-     "title": "Gloomswarm Ritualist",
-     "url": "https://mobalytics.gg/poe-2/builds/gloomswarm-ritualist"
-    },
-    {
-     "title": "Pohx's Radiant Grief Ritualist",
-     "url": "https://mobalytics.gg/poe-2/profile/pohx/builds/1-0-pohx-s-radiant-grief-ritualist"
-    },
-    {
-     "title": "Radiant Grief Righteous Fire Ritualist",
-     "url": "https://mobalytics.gg/poe-2/builds/radiant-grief-righteous-fire-ritualist"
-    }
-   ],
-   "items": [],
-   "name": "Ritualist",
-   "share": 6,
-   "skills": "Queen's Procession, Shadow Illusion; also Radiance",
-   "uniques": [
-    "Gloomform",
-    "Legionstride",
-    "Chernobog's Pillar",
-    "Nightscale",
-    "Fellflight",
-    "Arvil's Wheel",
-    "Winter's Bite",
-    "Treefingers",
-    "The Vertex",
-    "Mageblood",
-    "Pale Sovereign's Demand",
-    "Radiant Grief",
-    "Fireflower",
-    "Blackflame",
-    "Cracklecreep",
-    "Solerai's Radiance",
-    "Svalinn",
-    "Runeseeker's Call",
-    "Guiding Palm of the Heart"
-   ]
-  },
-  {
-   "cls": "druid",
-   "guides": [
-    {
-     "title": "Radiance shaman - walking simulator 1.0",
-     "url": "https://mobalytics.gg/poe-2/builds/exfluent-radiance-shaman-walking-simulator"
-    }
-   ],
-   "items": [
-    "Ruby Charm"
-   ],
-   "name": "Shaman",
-   "share": 1.63,
-   "skills": "Radiance, Blazing Glare, Thunderstorm, Flameblast",
-   "uniques": [
-    "Radiant Grief",
-    "Runeseeker's Call",
-    "Cracklecreep",
-    "Fireflower",
-    "Cloak of Flame",
-    "Solerai's Radiance"
-   ]
-  },
-  {
-   "cls": "warrior",
-   "guides": [
-    {
-     "title": "SSF Fire Spin2Win Smith of Kitava",
-     "url": "https://mobalytics.gg/poe-2/builds/blazeworks-tv-fire-cyclone-smith-of-kitava"
-    },
-    {
-     "title": "Fire Spell on Hit Builds",
-     "url": "https://mobalytics.gg/poe-2/builds/fire-dragon-smith-of-kitava"
-    }
-   ],
-   "items": [
-    "Plate Belt"
-   ],
-   "name": "Smith of Kitava",
-   "share": 1.23,
-   "skills": "Cyclone, Fire Spell on Hit, Detonate Dead",
-   "uniques": [
-    "Molten Tenet",
-    "Shavronne's Satchel"
-   ]
-  },
-  {
-   "cls": "huntress",
-   "guides": [
-    {
-     "title": "AoElena's Boss Baddie Zoo (Spiritwalker)",
-     "url": "https://mobalytics.gg/poe-2/profile/aoelena/builds/aoelena-s-spiritwalker-boss-tamer"
-    }
-   ],
-   "items": [],
-   "name": "Spirit Walker",
-   "share": 2.3,
-   "skills": "Tame Beast companions, Whirling Slash, Lightning Spear",
-   "uniques": [
-    "Sylvan's Effigy",
-    "Trenchtimbre",
-    "Starkonja's Head",
-    "Enfolding Dawn",
-    "The Infinite Pursuit",
-    "Valako's Roar",
-    "Lavianga's Spirits"
-   ]
-  },
-  {
-   "cls": "sorceress",
-   "guides": [
-    {
-     "title": "Spark Comet Stormweaver - Ultimate Endgame Guide",
-     "url": "https://mobalytics.gg/poe-2/builds/spark-comet-stormweaver-endgame-guide"
-    }
-   ],
-   "items": [
-    "Chiming Staff"
-   ],
-   "name": "Stormweaver",
-   "share": 2,
-   "skills": "Spark, Comet, Orb of Storms",
-   "uniques": [
-    "Call of the Brotherhood",
-    "Blueflame Bracers"
-   ]
-  },
-  {
-   "cls": "mercenary",
-   "guides": [
-    {
-     "title": "1.0 Tactician Buff stacker",
-     "url": "https://mobalytics.gg/poe-2/builds/ruetoo-tactician-mirage"
-    }
-   ],
-   "items": [],
-   "name": "Tactician",
-   "share": 1.61,
-   "skills": "Glacial Lance, Engage",
-   "uniques": [
-    "Painter's Servant",
-    "Belly of the Beast",
-    "Greentusk",
-    "Riptide"
-   ]
-  },
-  {
-   "cls": "warrior",
-   "guides": [
-    {
-     "title": "Behemoth - Aftershock/Armour Stacking Titan",
-     "url": "https://mobalytics.gg/poe-2/builds/carnarius-behemoth-aftershock-armour-stacking-titan"
-    },
-    {
-     "title": "[1.0] Stampede Titan + Boss Melter - Budget Friendly",
-     "url": "https://mobalytics.gg/poe-2/builds/stampede-warrior-kingkongor"
-    },
-    {
-     "title": "Ulf's Titan Sunder Slammer",
-     "url": "https://mobalytics.gg/poe-2/builds/titan-sunder-slammer-ulfhednar"
-    },
-    {
-     "title": "[1.0] Ancestral Bear Titan",
-     "url": "https://mobalytics.gg/poe-2/builds/dreamcore-bear-slams-titan"
-    },
-    {
-     "title": "[1.0] Alkaizer's Bear Titan SSF HC",
-     "url": "https://mobalytics.gg/poe-2/profile/alkaizerx/builds/1-0-alkaizer-s-bear-titan-ssfhc"
-    }
-   ],
-   "items": [
-    "Maji Talisman"
-   ],
-   "name": "Titan",
-   "share": 4,
-   "skills": "Sunder, Earthshatter; also Stampede, Furious Slam (bear)",
-   "uniques": [
-    "Blood Price",
-    "Loreweave",
-    "Xoph's Blood",
-    "Mageblood",
-    "Thrillsteel",
-    "Sadist's Mercy",
-    "Constricting Command",
-    "Ingenuity",
-    "Ryslatha's Coil",
-    "Heart of the Well",
-    "Amor Mandragora",
-    "Bhatair's Vengeance"
-   ]
-  },
-  {
-   "cls": "warrior",
-   "guides": [
-    {
-     "title": "Cyclone / Explosive Armour Breaker Warbringer",
-     "url": "https://mobalytics.gg/poe-2/builds/cyclone-armour-break-warbringer-warrior-build-league-starter"
-    }
-   ],
-   "items": [],
-   "name": "Warbringer",
-   "share": 0.44,
-   "skills": "Cyclone, Gladiator's Prowess, Engage",
-   "uniques": [
-    "Greentusk",
-    "Birth of Fury"
-   ]
-  },
-  {
-   "cls": "mercenary",
-   "guides": [
-    {
-     "title": "Pohx's Permafrost SSF Witchhunter",
-     "url": "https://mobalytics.gg/poe-2/builds/pohx-shatter-tactician"
-    }
-   ],
-   "items": [
-    "Dyad Crossbow",
-    "Gemini Crossbow",
-    "Twin Crossbow",
-    "Desolate Crossbow"
-   ],
-   "name": "Witchhunter",
-   "share": 0.45,
-   "skills": "Permafrost Bolts, Fragmentation Rounds",
-   "uniques": [
-    "Sine Aequo",
-    "Heatshiver",
-    "Constricting Command",
-    "Hyrri's Ire",
-    "The Pandemonius",
-    "Yoke of Suffering",
-    "Headhunter",
-    "Heart of the Well"
-   ]
-  }
- ]
+  ]
 }
