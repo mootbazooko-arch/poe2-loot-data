@@ -1,6 +1,6 @@
 {
-  "checked": "31 Dec 2026, 10:43",
-  "note": "Updated top 10 shares and added new gear and guides for Gemling Legionnaire, Titan and Acolyte of Chayula; three Mobalytics pages could not be opened.",
+  "checked": "1 Jan 2027, 10:44",
+  "note": "Updated top 10 shares and added new gear for Master at Arms, Knight, Deadeye and Spirit Walker; three Mobalytics guides could not be opened.",
   "builds": [
     {
       "cls": "monk",
@@ -28,7 +28,7 @@
       ],
       "items": [],
       "name": "Acolyte of Chayula",
-      "share": 10.6,
+      "share": 10.4,
       "skills": "Eclipse daggers, Shroud, Viper Strike; Archon of Chayula tornados; also Whirling Blades, Dreamer's Wrath, Radiance with Elemental Discharge",
       "uniques": [
         "Brutus' Lead Sprinkler",
@@ -182,6 +182,14 @@
         {
           "title": "[1.0] Deadeye Xbow Leveling by Bigdaddy - League Starter to Endgame",
           "url": "https://mobalytics.gg/poe-2/builds/big-daddy-deadeye-crossbow-levelling"
+        },
+        {
+          "title": "[1.0] Flame of Hope Ice Shot Deadeye",
+          "url": "https://mobalytics.gg/poe-2/builds/flame-of-hope-deadeye"
+        },
+        {
+          "title": "1.0: ICE SHOT Deadeye Ranger Build",
+          "url": "https://mobalytics.gg/poe-2/builds/0-3-lightning-speed-deadeye-leveling-marty"
         }
       ],
       "items": [
@@ -190,13 +198,15 @@
         "Subterfuge Mask"
       ],
       "name": "Deadeye",
-      "share": 4.9,
-      "skills": "Ice Shot, Snipe",
+      "share": 4.8,
+      "skills": "Ice Shot, Snipe, Blazing Vortex, Freezing Mark, Barrage",
       "uniques": [
         "Headhunter",
         "Heart of the Well",
         "Windripper",
-        "Leopold's Applause"
+        "Leopold's Applause",
+        "The Flame of Hope",
+        "Cadiro's Gambit"
       ]
     },
     {
@@ -256,7 +266,7 @@
         "Tasalian Greaves"
       ],
       "name": "Gemling Legionnaire",
-      "share": 4.1,
+      "share": 4,
       "skills": "Incendiary Shot, Oil Grenade, Fire Cyclone; also Permafrost Bolts, Fragmentation Rounds, Flameblast, Infernal Step",
       "uniques": [
         "Belly of the Beast",
@@ -309,7 +319,7 @@
         "Dueling Wand"
       ],
       "name": "Infernalist",
-      "share": 6.4,
+      "share": 6.5,
       "skills": "Essence Drain, Contagion, Ember Fusillade, Living Bomb; also Storm Caster, Frostflame, Archmage, Arc and Comet",
       "uniques": [
         "Byrnabas",
@@ -350,7 +360,7 @@
       ],
       "items": [],
       "name": "Infiltrator",
-      "share": 6.4,
+      "share": 6.1,
       "skills": "Viper Strike, Shrapnel Trap, Shroud; also Whirling Blades, Blade of Night",
       "uniques": [
         "Brutus' Lead Sprinkler",
@@ -411,7 +421,7 @@
         "Revered Vestments"
       ],
       "name": "Knight",
-      "share": 9.1,
+      "share": 9.6,
       "skills": "Charged Slash, Summon Squire (Earthshatter, Infernal Cry)",
       "uniques": [
         "Brutus' Lead Sprinkler",
@@ -428,7 +438,8 @@
         "Abyssus",
         "Bristleboar",
         "Chernobog's Pillar",
-        "Blood Price"
+        "Blood Price",
+        "The Fallen Formation"
       ]
     },
     {
@@ -510,6 +521,10 @@
         {
           "title": "Raxx's 1.0 Eviscerate Master at Arms Leveling & Endgame Guide",
           "url": "https://mobalytics.gg/poe-2/builds/raxxanterax-eviscerate-master-at-arms-guide"
+        },
+        {
+          "title": "[1.0] Fubgun Sandblast Master at Arms",
+          "url": "https://mobalytics.gg/poe-2/builds/sandblast-master-at-arms"
         }
       ],
       "items": [
@@ -519,7 +534,7 @@
       ],
       "name": "Master at Arms",
       "share": 23.1,
-      "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter",
+      "skills": "Eviscerate, Engage, Sandblast; also Perforate, Cyclone, Sunder, Earthshatter, Infernal Cry",
       "uniques": [
         "Greentusk",
         "Amor Mandragora",
@@ -528,7 +543,10 @@
         "Mageblood",
         "Constricting Command",
         "Pragmatism",
-        "Oro's Sacrifice"
+        "Oro's Sacrifice",
+        "Palm of the Dreamer",
+        "Morior Invictus",
+        "Svalinn"
       ]
     },
     {
@@ -588,7 +606,7 @@
       ],
       "items": [],
       "name": "Ritualist",
-      "share": 6.2,
+      "share": 6.4,
       "skills": "Queen's Procession, Shadow Illusion; also Radiance",
       "uniques": [
         "Gloomform",
@@ -664,12 +682,16 @@
         {
           "title": "AoElena's Boss Baddie Zoo (Spiritwalker)",
           "url": "https://mobalytics.gg/poe-2/profile/aoelena/builds/aoelena-s-spiritwalker-boss-tamer"
+        },
+        {
+          "title": "[1.0] T15+ Zoo Companion Huntress",
+          "url": "https://mobalytics.gg/poe-2/builds/zoo-companion-huntress-imortilize"
         }
       ],
       "items": [],
       "name": "Spirit Walker",
       "share": 2.3,
-      "skills": "Tame Beast companions, Whirling Slash, Lightning Spear",
+      "skills": "Tame Beast companions, Azmerian Wolf, Wild Protector, Wolf Pack, Voltaic Mark; also Whirling Slash, Lightning Spear",
       "uniques": [
         "Sylvan's Effigy",
         "Trenchtimbre",
@@ -677,7 +699,10 @@
         "Enfolding Dawn",
         "The Infinite Pursuit",
         "Valako's Roar",
-        "Lavianga's Spirits"
+        "Lavianga's Spirits",
+        "Tyranny's Grip",
+        "Darkness Enthroned",
+        "Grip of Kulemak"
       ]
     },
     {
